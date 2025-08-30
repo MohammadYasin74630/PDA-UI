@@ -1,2 +1,2 @@
 # PDA-UI
-live link: https://pda-ui.netlify.app/
+live link: https://ui-pda.netlify.app/
